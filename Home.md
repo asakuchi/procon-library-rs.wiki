@@ -1,1 +1,7 @@
-Welcome to the procon-library-rs wiki!
+# Git hooks
+
+ローカルで設定しておく。
+
+```bash
+git config core.hooksPath .githooks
+```
